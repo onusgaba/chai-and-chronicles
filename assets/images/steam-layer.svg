@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" width="200" height="400">
+  <defs>
+    <linearGradient id="steamG" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FFE0B2" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFF3E0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M90 380 C 60 300, 140 240, 80 160 C 40 100, 110 50, 95 10" fill="none" stroke="url(#steamG)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 370 C 150 280, 70 210, 130 140 C 170 80, 110 40, 125 15" fill="none" stroke="url(#steamG)" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  <path d="M105 390 C 80 320, 120 270, 100 200 C 80 140, 130 90, 110 30" fill="none" stroke="url(#steamG)" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,440 @@
+/* ==========================================================================
+   CHAI & CHRONICLES - MOBILE FIRST & RESPONSIVE STYLESHEET
+   Optimized for: Mobile (360px, 375px, 390px, 412px, 480px),
+                  Tablet (768px - 1024px),
+                  Desktop (1280px+)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. MOBILE BOTTOM ACTION BAR (App-like thumb experience)
+   -------------------------------------------------------------------------- */
+.mobile-bottom-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(42, 23, 12, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1.5px solid var(--color-brass);
+  z-index: 1500;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)) 12px;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-bottom-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.mobile-bottom-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-parchment);
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  min-width: 60px;
+  min-height: 44px;
+}
+
+.mobile-bottom-item svg,
+.mobile-bottom-item span.icon {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+  color: var(--color-saffron);
+}
+
+.mobile-bottom-item:active,
+.mobile-bottom-item.active {
+  color: var(--color-saffron-light);
+  transform: scale(0.95);
+}
+
+.mobile-bottom-item.highlight-order {
+  background: linear-gradient(135deg, var(--color-maroon), var(--color-maroon-dark));
+  color: #fff;
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  border: 1px solid var(--color-saffron);
+}
+
+.mobile-bottom-item.highlight-order span.icon {
+  color: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   2. DESKTOP SCREENS (1024px to 1280px+)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1280px) {
+  .container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. TABLET BREAKPOINTS (<= 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 76px;
+  }
+
+  .main-nav-links {
+    gap: 18px;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .kulhad-3d-wrapper {
+    width: 320px;
+    height: 320px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .signature-card-item {
+    flex: 0 0 calc(50% - 14px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. MOBILE & TABLET HAMBURGER TRIGGER (<= 992px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .main-nav-links {
+    display: none;
+  }
+
+  .mobile-nav-toggle {
+    display: flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-order-platforms {
+    justify-content: center;
+  }
+
+  .hero-visual-stage {
+    order: -1;
+    padding: 10px 0;
+  }
+
+  .kulhad-3d-wrapper {
+    width: 290px;
+    height: 290px;
+    margin: 0 auto;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    text-align: center;
+  }
+
+  .story-content .story-quote {
+    border-left: none;
+    border-top: 2px solid var(--color-saffron);
+    border-bottom: 2px solid var(--color-saffron);
+    padding: 16px 0;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  /* Custom Cursor disabled on mobile/touch screens */
+  .custom-cursor-dot,
+  .custom-cursor-ring {
+    display: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. MOBILE DEVICES (<= 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  body {
+    font-size: 15px;
+    /* Add extra padding at the bottom so content isn't hidden behind the mobile bottom bar */
+    padding-bottom: 68px;
+  }
+
+  /* Show mobile bottom app bar */
+  .mobile-bottom-bar {
+    display: block;
+  }
+
+  .top-ticker-banner {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    flex-wrap: wrap;
+    gap: 6px;
+    line-height: 1.4;
+  }
+
+  .live-status-pill {
+    display: none; /* Keep header clean on small phones */
+  }
+
+  .brand-name {
+    font-size: 1.25rem;
+  }
+
+  .brand-icon-box {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-icon-box svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .hero-section {
+    padding: 24px 0 50px 0;
+    min-height: auto;
+  }
+
+  .hero-headline {
+    font-size: clamp(2rem, 8vw, 2.7rem);
+    line-height: 1.2;
+  }
+
+  .hero-tagline {
+    font-size: 1.15rem;
+  }
+
+  .hero-description {
+    font-size: 0.98rem;
+    margin-bottom: 24px;
+  }
+
+  /* Signature Carousel Mobile */
+  .signature-card-item {
+    flex: 0 0 88%;
+    min-width: 270px;
+    height: 420px;
+  }
+
+  .carousel-track-wrapper {
+    touch-action: pan-y;
+  }
+
+  .form-group-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-form-card {
+    padding: 24px 18px;
+  }
+
+  .menu-filter-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .menu-category-tabs {
+    width: 100%;
+    padding-bottom: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .menu-extra-filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .menu-search-input {
+    width: 100%;
+    min-height: 42px;
+  }
+  .menu-search-input:focus {
+    width: 100%;
+  }
+
+  .menu-items-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .menu-card {
+    padding: 20px 18px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-bottom-row {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-card {
+    padding: 30px 18px;
+  }
+
+  .testimonial-quote {
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+
+  .postcard-stamp {
+    display: none;
+  }
+
+  .lightbox-nav-btn {
+    display: none; /* Mobile users swipe or use tap controls */
+  }
+
+  .cta-banner-card {
+    padding: 36px 20px;
+  }
+
+  /* Back to Top adjustments */
+  .back-to-top-btn {
+    bottom: 76px; /* Above the mobile bar */
+    right: 18px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. COMPACT SMARTPHONES (<= 480px, down to 360px & iPhone SE)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .kulhad-3d-wrapper {
+    width: 250px;
+    height: 250px;
+  }
+
+  .btn {
+    width: 100%;
+    min-height: 48px; /* High accessibility touch target */
+    font-size: 0.92rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .cta-banner-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  .cta-banner-actions .btn {
+    width: 100%;
+  }
+
+  .platform-pill-group {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .ambient-audio-btn {
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+
+  .ambient-audio-btn .audio-label {
+    display: none; /* Keep just the wave icon on ultra-narrow screens */
+  }
+
+  .story-book-3d {
+    max-width: 100%;
+  }
+
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Menu Cards tap targets */
+  .menu-card-bottom button {
+    width: 100%;
+    margin-top: 8px;
+  }
+  .menu-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+/* Extra small screens (<= 360px) */
+@media (max-width: 360px) {
+  .kulhad-3d-wrapper {
+    width: 220px;
+    height: 220px;
+  }
+
+  .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .signature-card-item {
+    flex: 0 0 92%;
+    min-width: 240px;
+  }
+}

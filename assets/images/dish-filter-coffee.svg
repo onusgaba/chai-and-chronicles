@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="fcBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3A2818"/>
+      <stop offset="100%" stop-color="#1B1107"/>
+    </radialGradient>
+    <linearGradient id="brassDabarah" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="30%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#9E7818"/>
+      <stop offset="100%" stop-color="#594208"/>
+    </linearGradient>
+    <radialGradient id="coffeeFoam" cx="48%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#FFF8E7"/>
+      <stop offset="35%" stop-color="#DEB887"/>
+      <stop offset="75%" stop-color="#8B4513"/>
+      <stop offset="100%" stop-color="#4A2608"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#fcBg)"/>
+
+  <!-- Shadow -->
+  <ellipse cx="200" cy="245" rx="120" ry="25" fill="#140A03" opacity="0.4"/>
+
+  <!-- Dabarah (Wide Brass Bowl Base) -->
+  <path d="M125 180 L140 230 Q200 250 260 230 L275 180 Z" fill="url(#brassDabarah)" stroke="#594208" stroke-width="1.5"/>
+  <ellipse cx="200" cy="180" rx="75" ry="20" fill="url(#brassDabarah)" stroke="#594208" stroke-width="1.5"/>
+  <ellipse cx="200" cy="178" rx="68" ry="17" fill="#69460A"/>
+
+  <!-- Tumbler (Tall Fluted Brass Glass Standing in Dabarah) -->
+  <path d="M165 90 L172 205 Q200 215 228 205 L235 90 Z" fill="url(#brassDabarah)" stroke="#594208" stroke-width="1.5"/>
+  <!-- Tumbler Rim -->
+  <ellipse cx="200" cy="90" rx="35" ry="11" fill="#FFE082" stroke="#594208" stroke-width="1"/>
+
+  <!-- Thick Frothy South Indian Kaapi Foam -->
+  <ellipse cx="200" cy="89" rx="32" ry="9.5" fill="url(#coffeeFoam)"/>
+  <!-- Bubbles -->
+  <circle cx="192" cy="88" r="2.2" fill="#FFF"/>
+  <circle cx="206" cy="89" r="1.8" fill="#FFF"/>
+  <circle cx="200" cy="91" r="2.5" fill="#FFF"/>
+
+  <!-- Overflowing Droplet on Brass Tumbler Side -->
+  <path d="M185 92 Q183 120 185 140" stroke="#7A3F18" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Coffee Steam -->
+  <path d="M195 75 Q185 50 200 25" fill="none" stroke="#FFE082" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M210 70 Q225 45 205 20" fill="none" stroke="#FFF8E7" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

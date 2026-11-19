@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="terracottaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E07A5F"/>
+      <stop offset="60%" stop-color="#C85A32"/>
+      <stop offset="100%" stop-color="#7A3018"/>
+    </linearGradient>
+    <linearGradient id="teaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4A300"/>
+      <stop offset="50%" stop-color="#C06C28"/>
+      <stop offset="100%" stop-color="#5A3A22"/>
+    </linearGradient>
+    <radialGradient id="steamGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE6A7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FF8C1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Background Disc -->
+  <circle cx="32" cy="32" r="30" fill="#3E2314" stroke="#F4A300" stroke-width="2"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#FF8C1A" stroke-width="0.75" stroke-dasharray="2 2"/>
+  
+  <!-- Steam Glow -->
+  <circle cx="32" cy="18" r="12" fill="url(#steamGlow)"/>
+  
+  <!-- Steam Curves -->
+  <path d="M28 20 Q26 14 30 9 T28 3" fill="none" stroke="#FFE6A7" stroke-width="1.8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M36 21 Q38 15 34 10 T36 4" fill="none" stroke="#F4A300" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  
+  <!-- Kulhad Body -->
+  <path d="M20 26 L23 48 Q24 53 32 53 Q40 53 41 48 L44 26 Z" fill="url(#terracottaGrad)" stroke="#5A2412" stroke-width="1"/>
+  <!-- Kulhad Ribs / Terracotta Groove Rings -->
+  <path d="M21.5 33 Q32 35 42.5 33" fill="none" stroke="#9A3C1D" stroke-width="1.2"/>
+  <path d="M22.5 40 Q32 42 41.5 40" fill="none" stroke="#9A3C1D" stroke-width="1.2"/>
+  
+  <!-- Kulhad Rim & Hot Chai -->
+  <ellipse cx="32" cy="26" rx="12" ry="4" fill="#9A3C1D" stroke="#5A2412" stroke-width="0.75"/>
+  <ellipse cx="32" cy="26" rx="10.5" ry="3" fill="url(#teaGrad)"/>
+  
+  <!-- Froth Bubble -->
+  <circle cx="30" cy="25.5" r="1.2" fill="#FFF3DF" opacity="0.9"/>
+  <circle cx="34" cy="26" r="0.9" fill="#FFF3DF" opacity="0.8"/>
+  <circle cx="32" cy="27" r="0.7" fill="#FFF3DF" opacity="0.7"/>
+
+  <!-- Golden Saffron Star -->
+  <polygon points="32,56 33.5,60 38,60 34.5,62.5 36,66.5 32,64 28,66.5 29.5,62.5 26,60 30.5,60" fill="#F4A300" transform="scale(0.35) translate(46, 68)"/>
+</svg>

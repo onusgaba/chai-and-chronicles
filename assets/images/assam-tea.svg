@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="assamSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE0B2"/>
+      <stop offset="40%" stop-color="#FFCC80"/>
+      <stop offset="100%" stop-color="#FFF3E0"/>
+    </linearGradient>
+    <linearGradient id="assamHills" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2E7D32"/>
+      <stop offset="60%" stop-color="#1B5E20"/>
+      <stop offset="100%" stop-color="#0A3311"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="400" height="280" fill="url(#assamSky)"/>
+  <circle cx="300" cy="70" r="35" fill="#FFA726" opacity="0.8"/>
+  <!-- Mist over Brahmaputra valley -->
+  <path d="M0 120 Q120 100 250 120 T400 110 L400 150 L0 150 Z" fill="#FFF9E6" opacity="0.5"/>
+  <!-- Layered Tea Terraces -->
+  <path d="M0 140 Q100 115 220 135 T400 125 L400 280 L0 280 Z" fill="#388E3C"/>
+  <path d="M0 175 Q150 150 280 170 T400 160 L400 280 L0 280 Z" fill="url(#assamHills)"/>
+  <!-- Tea Bushes Rows -->
+  <path d="M-20 220 Q80 190 200 215 T420 200" fill="none" stroke="#66BB6A" stroke-width="12" stroke-linecap="round" stroke-dasharray="14 10"/>
+  <path d="M-20 255 Q100 225 240 250 T420 235" fill="none" stroke="#4CAF50" stroke-width="15" stroke-linecap="round" stroke-dasharray="16 12"/>
+  <!-- Tea Plucker Silhouette with Woven Cane Basket -->
+  <circle cx="160" cy="182" r="7" fill="#795548"/>
+  <polygon points="152,192 168,192 172,225 148,225" fill="#D32F2F"/>
+  <polygon points="166,186 178,188 180,210 166,208" fill="#F57C00"/>
+</svg>

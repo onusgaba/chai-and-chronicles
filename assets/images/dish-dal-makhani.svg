@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="dmBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#302018"/>
+      <stop offset="100%" stop-color="#180D09"/>
+    </radialGradient>
+    <radialGradient id="dalGravy" cx="48%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#542B1A"/>
+      <stop offset="50%" stop-color="#3D1D11"/>
+      <stop offset="100%" stop-color="#241008"/>
+    </radialGradient>
+    <linearGradient id="naanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3E0"/>
+      <stop offset="50%" stop-color="#FFE0B2"/>
+      <stop offset="100%" stop-color="#D7A15C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#dmBg)"/>
+
+  <!-- Tandoori Butter Naan (Folded in Background) -->
+  <path d="M220 70 C310 50, 360 120, 340 180 C290 190, 240 140, 220 70 Z" fill="url(#naanGrad)" stroke="#B26A20" stroke-width="1.5"/>
+  <!-- Charred Tandoor Blisters on Naan -->
+  <ellipse cx="270" cy="95" rx="10" ry="6" fill="#5D2C04" opacity="0.75"/>
+  <ellipse cx="300" cy="130" rx="14" ry="8" fill="#421E01" opacity="0.8"/>
+  <ellipse cx="250" cy="120" rx="8" ry="5" fill="#663408" opacity="0.7"/>
+  <path d="M280 80 Q290 120 270 145" stroke="#FFF" stroke-width="2" opacity="0.6"/>
+
+  <!-- Black Dal Makhani Bowl (Brass & Terracotta Handi) -->
+  <ellipse cx="170" cy="180" rx="110" ry="55" fill="#140602" opacity="0.4"/>
+  <path d="M80 160 C80 235, 260 235, 260 160 Z" fill="#9C441E" stroke="#5D200A" stroke-width="2"/>
+  <ellipse cx="170" cy="160" rx="90" ry="30" fill="#752B10"/>
+  <ellipse cx="170" cy="158" rx="84" ry="26" fill="url(#dalGravy)"/>
+
+  <!-- Urad Beans / Kidney Beans Texture -->
+  <circle cx="140" cy="155" r="4" fill="#1E0C04"/>
+  <circle cx="190" cy="162" r="3.5" fill="#1E0C04"/>
+  <circle cx="160" cy="168" r="3" fill="#1E0C04"/>
+  <circle cx="210" cy="152" r="3" fill="#1E0C04"/>
+
+  <!-- Cream Swirl -->
+  <path d="M125 156 Q170 140 215 158 T170 170" fill="none" stroke="#FFFDF5" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Fresh Ginger Juliennes -->
+  <line x1="165" y1="150" x2="175" y2="160" stroke="#FFE082" stroke-width="2"/>
+  <line x1="172" y1="148" x2="178" y2="155" stroke="#FFE082" stroke-width="1.8"/>
+  <!-- Coriander Garnish -->
+  <circle cx="155" cy="160" r="2" fill="#43A047"/>
+  <circle cx="185" cy="158" r="2.5" fill="#43A047"/>
+</svg>

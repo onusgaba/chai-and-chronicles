@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgG" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4A2613"/>
+      <stop offset="100%" stop-color="#241006"/>
+    </radialGradient>
+    <linearGradient id="kulhadT" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8D3B1B"/>
+      <stop offset="40%" stop-color="#D96E3E"/>
+      <stop offset="100%" stop-color="#69240A"/>
+    </linearGradient>
+    <radialGradient id="chaiF" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE0B2"/>
+      <stop offset="50%" stop-color="#D78538"/>
+      <stop offset="100%" stop-color="#6E310C"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgG)"/>
+  <!-- Decorative Ring -->
+  <circle cx="200" cy="150" r="120" fill="none" stroke="#F4A300" stroke-width="1" stroke-dasharray="3 3" opacity="0.3"/>
+  
+  <!-- Brass Coaster -->
+  <ellipse cx="200" cy="235" rx="100" ry="24" fill="#C59B27"/>
+  <ellipse cx="200" cy="232" rx="90" ry="20" fill="#E6C25B"/>
+  <ellipse cx="200" cy="230" rx="85" ry="18" fill="#9E7818"/>
+
+  <!-- Kulhad -->
+  <path d="M155 120 L168 215 Q174 228 200 228 Q226 228 232 215 L245 120 Z" fill="url(#kulhadT)"/>
+  <!-- Clay Ridge -->
+  <path d="M158 155 Q200 170 242 155" fill="none" stroke="#8D3B1B" stroke-width="2.5"/>
+  <path d="M163 185 Q200 196 237 185" fill="none" stroke="#8D3B1B" stroke-width="2"/>
+  
+  <!-- Rim & Chai -->
+  <ellipse cx="200" cy="120" rx="45" ry="14" fill="#8D3B1B"/>
+  <ellipse cx="200" cy="118" rx="40" ry="11" fill="url(#chaiF)"/>
+  <!-- Froth & Saffron -->
+  <circle cx="195" cy="117" r="2" fill="#FFF"/>
+  <circle cx="204" cy="119" r="1.5" fill="#FFF"/>
+  <path d="M192 116 Q197 114 200 118" fill="none" stroke="#E65100" stroke-width="1"/>
+
+  <!-- Star Anise & Mint -->
+  <circle cx="130" cy="225" r="8" fill="#5D2E12"/>
+  <path d="M260 215 C250 205, 275 200, 280 215 C275 225, 265 220, 260 215 Z" fill="#43A047"/>
+
+  <!-- Steam -->
+  <path d="M190 100 Q180 70 195 45 T190 20" fill="none" stroke="#FFE0B2" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M210 95 Q225 65 205 40 T215 15" fill="none" stroke="#F4A300" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

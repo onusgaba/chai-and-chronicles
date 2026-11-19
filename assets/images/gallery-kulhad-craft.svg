@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" width="100%" height="100%">
+  <defs>
+    <radialGradient id="wheelGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFCC80" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#211007" stop-opacity="0.95"/>
+    </radialGradient>
+    <radialGradient id="clayGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E2784B"/>
+      <stop offset="50%" stop-color="#A54320"/>
+      <stop offset="100%" stop-color="#5A2412"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="380" fill="#211007"/>
+  <rect width="500" height="380" fill="url(#wheelGlow)"/>
+
+  <!-- Potter's Wheel (Chak) -->
+  <ellipse cx="250" cy="280" rx="190" ry="55" fill="#3E2723" stroke="#5D4037" stroke-width="4"/>
+  <ellipse cx="250" cy="275" rx="170" ry="46" fill="#4E342E"/>
+  <ellipse cx="250" cy="270" rx="140" ry="36" fill="#2D1509"/>
+
+  <!-- Rotating Motion Blur Lines on Wheel -->
+  <ellipse cx="250" cy="270" rx="120" ry="30" fill="none" stroke="#D7CCC8" stroke-width="1.5" stroke-dasharray="20 14" opacity="0.4"/>
+
+  <!-- Clay Cone Being Shaped into Kulhad -->
+  <path d="M210 260 L220 160 Q250 150 280 160 L290 260 Z" fill="url(#clayGrad)"/>
+  <ellipse cx="250" cy="160" rx="30" ry="9" fill="#E2784B" stroke="#5A2412" stroke-width="1"/>
+  <ellipse cx="250" cy="159" rx="24" ry="7" fill="#803517"/>
+
+  <!-- Potter's Skilled Hands Shaping the Wet Earth -->
+  <!-- Left Hand -->
+  <path d="M140 210 C170 190, 200 175, 222 170 C225 185, 215 205, 170 230 Z" fill="#D7A15C"/>
+  <!-- Right Hand -->
+  <path d="M360 210 C330 190, 300 175, 278 170 C275 185, 285 205, 330 230 Z" fill="#D7A15C"/>
+
+  <!-- Row of Freshly Turned Kulhads Drying in Sunlight -->
+  <g transform="translate(60, 290) scale(0.6)">
+    <path d="M10 20 L16 55 Q20 62 40 62 Q60 62 64 55 L70 20 Z" fill="#C85A32"/>
+    <ellipse cx="40" cy="20" rx="30" ry="7" fill="#A54320"/>
+  </g>
+  <g transform="translate(100, 300) scale(0.6)">
+    <path d="M10 20 L16 55 Q20 62 40 62 Q60 62 64 55 L70 20 Z" fill="#C85A32"/>
+    <ellipse cx="40" cy="20" rx="30" ry="7" fill="#A54320"/>
+  </g>
+  <g transform="translate(380, 295) scale(0.6)">
+    <path d="M10 20 L16 55 Q20 62 40 62 Q60 62 64 55 L70 20 Z" fill="#C85A32"/>
+    <ellipse cx="40" cy="20" rx="30" ry="7" fill="#A54320"/>
+  </g>
+</svg>

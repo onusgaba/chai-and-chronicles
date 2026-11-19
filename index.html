@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#3A1E11">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Chai & Chronicles | "Every cup tells a story" — Indian Storytelling Cafe</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Chai & Chronicles is an authentic Indian storytelling book-cafe. Savor artisanal kulhad chai, regional street bites, Mughlai curries, and live poetry baithaks in an old-world sanctuary.">
+  <meta name="keywords" content="Chai and Chronicles, Indian cafe, Kulhad chai, Masala chai, Book cafe, Pune cafe, Storytelling cafe, Samosa, Butter Chicken, Live poetry open mic">
+  <meta name="author" content="Chai & Chronicles">
+  <link rel="canonical" href="https://www.chaiandchronicles.com/">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Chai & Chronicles | Every cup tells a story.">
+  <meta property="og:description" content="An old-world Indian book-cafe celebrating terracotta kulhads, single-estate teas, handwritten diaries, and soul food.">
+  <meta property="og:image" content="./assets/images/hero-kulhad.svg">
+  <meta property="og:url" content="https://www.chaiandchronicles.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chai & Chronicles — Every cup tells a story">
+  <meta name="twitter:description" content="Step into a nostalgic Indian cafe of artisanal kulhads, spices, and live literature evenings.">
+  <meta name="twitter:image" content="./assets/images/hero-kulhad.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+
+  <!-- JSON-LD LocalBusiness / Restaurant Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Chai & Chronicles",
+    "image": "https://www.chaiandchronicles.com/assets/images/hero-kulhad.svg",
+    "url": "https://www.chaiandchronicles.com/",
+    "telephone": "+91999999999",
+    "priceRange": "₹30 - ₹450",
+    "servesCuisine": ["Indian", "Chai", "Snacks", "Mughlai", "Street Food", "Desserts"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Miami Town, Near Bully Center",
+      "addressLocality": "Lunow",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "menu": "https://www.chaiandchronicles.com/menu.html",
+    "acceptsReservations": "True"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Accessible Skip to Content Link -->
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Smooth Intro Preloader (Never blocks > 1s) -->
+  <div id="site-preloader" class="site-preloader" aria-hidden="true">
+    <div class="preloader-kulhad-art">
+      <img src="./assets/icons/favicon.svg" alt="Steaming Kulhad" width="90" height="90">
+    </div>
+    <h2 class="preloader-title">Chai & Chronicles</h2>
+    <p class="preloader-subtitle">Brewing stories from the heart of India...</p>
+  </div>
+
+  <!-- Announcement Ticker ("Today's Special" - Easy to edit in 1 line!) -->
+  <aside class="top-ticker-banner" aria-label="Today's Cafe Announcement">
+    <span class="top-ticker-badge">Today's Special</span>
+    <span class="top-ticker-text">
+      Monsoon Kesar Badam Chai served in terracotta kulhad + piping hot Onion Pakoras with mint chutney • <strong>Special Combo at ₹129</strong>
+    </span>
+  </aside>
+
+  <!-- Sticky Main Header & Navigation -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrapper">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo-link" aria-label="Chai & Chronicles Home">
+        <div class="brand-icon-box">
+          <img src="./assets/icons/favicon.svg" alt="Chai Cup Logo" width="28" height="28">
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">Chai <span>&</span> Chronicles</span>
+          <span class="brand-tagline">Every cup tells a story.</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="main-nav-links" role="navigation" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Visit & Contact</a>
+      </nav>
+
+      <!-- Header Actions Right -->
+      <div class="header-actions">
+        <!-- Live Open Badge -->
+        <div class="live-status-pill" title="Cafe is open right now">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Open Now • 8 AM - 11 PM</span>
+        </div>
+
+        <!-- Ambient Sitar/Lo-Fi Music Toggle -->
+        <button id="ambient-audio-toggle" class="ambient-audio-btn" aria-label="Toggle soothing sitar background ambiance" aria-pressed="false">
+          <span class="audio-sound-wave" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="audio-label">Sitar Ambiance</span>
+        </button>
+
+        <!-- Order Online Action Button -->
+        <a href="menu.html" class="btn btn-primary btn-chai-fill" style="padding: 9px 20px; font-size: 0.88rem; min-height: 38px;">
+          Order Now
+        </a>
+
+        <!-- Mobile Hamburger Toggle Button -->
+        <button class="mobile-nav-toggle" aria-label="Open mobile navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-drawer-header">
+        <div class="brand-titles">
+          <span class="brand-name">Chai <span>&</span> Chronicles</span>
+          <span class="brand-tagline">Every cup tells a story.</span>
+        </div>
+        <button class="mobile-close-btn" aria-label="Close mobile menu">&times;</button>
+      </div>
+
+      <nav class="mobile-nav-list">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu & Specials</a>
+        <a href="about.html" class="nav-link">Our Story & Heritage</a>
+        <a href="gallery.html" class="nav-link">Cafe Gallery</a>
+        <a href="contact.html" class="nav-link">Contact & Reservations</a>
+      </nav>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1px solid rgba(90,58,34,0.15);">
+      <a href="menu.html" class="btn btn-primary" style="width: 100%;">View Full Menu</a>
+      <a href="contact.html" class="btn btn-secondary" style="width: 100%;">Reserve a Table</a>
+      <p style="font-size: 0.82rem; color: var(--color-text-muted); text-align: center; margin-top: 6px;">
+        Open daily: 8:00 AM – 11:00 PM
+      </p>
+    </div>
+  </aside>
+
+  <!-- Main Page Content -->
+  <main id="main-content">
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" aria-label="Introduction">
+      <div class="hero-backdrop-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content reveal-left">
+          <div class="hero-badge">
+            <span>✨</span> A Sanctuary of Stories, Spices & Steaming Kulhads
+          </div>
+
+          <h1 class="hero-headline">
+            Where Every Cup <br>Spills A <span class="highlight">Poetic Story.</span>
+          </h1>
+
+          <p class="hero-tagline">
+            "Ek pyaali kadak chai, purani kitabein aur beparwah guftagu."
+          </p>
+
+          <p class="hero-description">
+            Welcome to Chai & Chronicles — an old-world Indian book-cafe where slow-simmered Assam orthodox teas meet handwritten diaries, brass kettles, and comforting monsoon bites. Take a seat under the warm Mughal arches and let the day gently unwind.
+          </p>
+
+          <!-- Primary Hero Actions -->
+          <div class="hero-cta-group">
+            <a href="menu.html" class="btn btn-primary btn-chai-fill">
+              View Our Menu
+            </a>
+            <a href="contact.html" class="btn btn-secondary">
+              Book a Table
+            </a>
+          </div>
+
+          <!-- Quick Delivery Platforms (Commented placeholder links) -->
+          <div class="hero-order-platforms">
+            <span class="order-platform-label">Order direct to your doorstep:</span>
+            <div class="platform-pill-group">
+              <a href="https://www.zomato.com/chaiandchronicles" target="_blank" rel="noopener noreferrer" class="platform-pill zomato">
+                <span>🔴</span> Zomato
+              </a>
+              <a href="https://www.swiggy.com/chaiandchronicles" target="_blank" rel="noopener noreferrer" class="platform-pill swiggy">
+                <span>🟠</span> Swiggy
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Rotating & Floating Kulhad Chai Stage -->
+        <div class="hero-visual-stage reveal-right">
+          <!-- Floating Leaf & Marigold Petal Particles -->
+          <div class="floating-elements-container" aria-hidden="true">
+            <img src="./assets/images/tea-leaf.svg" alt="" class="floating-particle floating-leaf-1">
+            <img src="./assets/images/tea-leaf.svg" alt="" class="floating-particle floating-leaf-2">
+            <img src="./assets/images/marigold-petal.svg" alt="" class="floating-particle floating-petal-1">
+            <img src="./assets/images/marigold-petal.svg" alt="" class="floating-particle floating-petal-2">
+          </div>
+
+          <!-- 3D Perspective Wrapper -->
+          <div class="kulhad-3d-wrapper">
+            <!-- Rising Steam Tendrils -->
+            <div class="steam-layer-container" aria-hidden="true">
+              <img src="./assets/images/steam-layer.svg" alt="" class="steam-path">
+              <img src="./assets/images/steam-layer.svg" alt="" class="steam-path">
+            </div>
+
+            <!-- Handcrafted 3D Kulhad Cup Illustration -->
+            <div class="kulhad-3d-cup">
+              <img src="./assets/images/hero-kulhad.svg" alt="Handcrafted 3D Terracotta Kulhad Chai with Rising Steam" width="380" height="380">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Garland Divider -->
+    <div class="garland-divider" aria-hidden="true">
+      <div class="garland-flower-icon">
+        <img src="./assets/images/marigold-petal.svg" alt="" width="26" height="26">
+      </div>
+    </div>
+
+    <!-- 2. "OUR STORY" TEASER WITH 3D INTERACTIVE BOOK -->
+    <section class="story-teaser-section" aria-labelledby="story-teaser-heading">
+      <div class="container story-grid">
+        <!-- 3D Interactive Story Book -->
+        <div class="story-book-container reveal-left">
+          <div class="story-book-3d" title="Click or hover to examine our chronicle diary">
+            <img src="./assets/images/story-diary.svg" alt="3D Vintage Handwritten Chronicle Diary and Tea Book" width="480" height="360">
+            <div class="story-book-shadow"></div>
+          </div>
+        </div>
+
+        <!-- Story Content -->
+        <div class="story-content reveal-right">
+          <div class="section-pretitle">
+            <span>📖</span> The Art of the Adda
+          </div>
+          <h2 id="story-teaser-heading">A Haven Where Conversations Simmer Slowly</h2>
+          
+          <p>
+            In an era of rushed takeaways, Chai & Chronicles was born as a celebration of the timeless Indian <em>adda</em> — that sacred, unhurried afternoon where poets, wanderers, dreamers, and old friends gather around a simmering pot of spiced tea.
+          </p>
+
+          <blockquote class="story-quote">
+            "We do not merely brew tea; we preserve memories in porous clay, handwritten diaries, and shared silences."
+          </blockquote>
+
+          <p>
+            Every kulhad is hand-thrown by rural potters in terracotta clay, infusing every sip with the fragrance of first monsoon rain on parched earth (<em>mitti ki khushboo</em>).
+          </p>
+
+          <div style="margin-top: 28px;">
+            <a href="about.html" class="btn btn-secondary">
+              Read Our Full Chronicle & Philosophy &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Garland Divider -->
+    <div class="garland-divider" aria-hidden="true">
+      <div class="garland-flower-icon">
+        <img src="./assets/images/rangoli-motif.svg" alt="" width="28" height="28">
+      </div>
+    </div>
+
+    <!-- 3. SIGNATURE DISHES & 3D FLIP CAROUSEL -->
+    <section class="signatures-section" aria-labelledby="signatures-heading">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal">
+          <div class="section-pretitle">
+            <span>✨</span> Handpicked Flavors
+          </div>
+          <h2 id="signatures-heading" class="section-title">
+            Signature Chronicles & Sips
+          </h2>
+          <p class="section-subtitle">
+            Hover or tap any card to reveal its culinary story, cultural heritage, and secret spices.
+          </p>
+        </div>
+
+        <!-- Carousel Navigation Bar -->
+        <div class="carousel-controls-bar reveal">
+          <div class="carousel-indicators" id="carousel-dots" aria-label="Carousel navigation dots"></div>
+          <div class="carousel-nav-btns">
+            <button class="carousel-arrow-btn" id="carousel-prev-btn" aria-label="Previous signature dish">&larr;</button>
+            <button class="carousel-arrow-btn" id="carousel-next-btn" aria-label="Next signature dish">&rarr;</button>
+          </div>
+        </div>
+
+        <!-- Carousel Track Wrapper (Drag & Swipe Enabled) -->
+        <div class="carousel-track-wrapper">
+          <div class="carousel-track" id="signature-carousel-track">
+
+            <!-- Card 1: Masala Chai -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-masala-chai.svg" alt="Kulhad Masala Chai" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator veg" title="Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Masala Chai</h3>
+                        </div>
+                        <span class="dish-price">₹49</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill bestseller">Bestseller</span>
+                        <span class="menu-tag-pill">Terracotta</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Slow-simmered with crushed ginger, green cardamom, cloves, and cinnamon.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Masala Chai</h4>
+                    <p class="back-cultural-story">
+                      "Inspired by grandmothers who crushed fresh spices in stone mortars at dawn. The porous unglazed clay draws out excess moisture, leaving a concentrated, velvety sip."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Spices:</strong> Sun-dried Sonth, Malabar Clove, Green Cardamom, Cassia Bark.
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹49</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Samosa with Chutney -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-samosa.svg" alt="Crispy Samosa with Chutney" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator veg" title="Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Samosa with Chutney</h3>
+                        </div>
+                        <span class="dish-price">₹50</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill bestseller">Bestseller</span>
+                        <span class="menu-tag-pill">Monsoon Classic</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Flaky pastry stuffed with spiced potatoes, green peas, and whole coriander seeds.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Samosa with Chutney</h4>
+                    <p class="back-cultural-story">
+                      "Our dough is hand-kneaded with cold ghee and ajwain seeds for that satisfying crunch, served with tangy jaggery-tamarind saunth and spicy mountain mint chutney."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Notes:</strong> Pounded coriander seeds, roasted cumin, pomegranate seeds (anardana).
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹50</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Butter Chicken -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-butter-chicken.svg" alt="Tandoori Butter Chicken in Copper Handi" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator non-veg" title="Non-Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Butter Chicken</h3>
+                        </div>
+                        <span class="dish-price">₹340</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill bestseller">Chef's Special</span>
+                        <span class="menu-tag-pill">Old Delhi Heritage</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Tandoor-charred chicken simmered in silky tomato gravy with rich butter swirl.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Butter Chicken</h4>
+                    <p class="back-cultural-story">
+                      "The golden recipe pioneered by Delhi dhabas in 1947: ripe plum tomatoes, roasted cashews, raw wild honey, and fragrant kasuri methi rubbed between palms."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Cooking Method:</strong> Smoked with live charcoal (Dhungar method) and finished with fresh makhan.
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹340</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: Dal Makhani with Naan -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-dal-makhani.svg" alt="Dal Makhani with Butter Naan" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator veg" title="Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Dal Makhani</h3>
+                        </div>
+                        <span class="dish-price">₹260</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill bestseller">Bestseller</span>
+                        <span class="menu-tag-pill">Slow Cooked</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Black urad lentils simmered for 16 hours over charcoal embers with butter naan.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Dal Makhani with Naan</h4>
+                    <p class="back-cultural-story">
+                      "True Bukhara tradition: simmered continuously through the quiet night, enriched with fresh dairy cream, crushed ginger, and served with blistering hot tandoori naan."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Simmer Time:</strong> 16 Hours over slow embers for natural velvety depth.
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹260</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5: Dum Biryani -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-biryani.svg" alt="Fragrant Basmati Dum Biryani" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator non-veg" title="Non-Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Chicken Biryani</h3>
+                        </div>
+                        <span class="dish-price">₹310</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill special">Dum Pukht</span>
+                        <span class="menu-tag-pill">Royal Saffron</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Basmati rice sealed in earthen handi with spiced chicken and golden fried onions.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Hyderabadi Dum Biryani</h4>
+                    <p class="back-cultural-story">
+                      "Sealed with whole wheat dough to trap every wisp of fragrance. Tender chicken and aged Basmati infused with kewra water, mint, and pure saffron milk."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Garnish:</strong> Golden birista, toasted cashews, fresh mint, and burani raita.
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹310</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6: Gulab Jamun -->
+            <div class="signature-card-item">
+              <div class="flip-card-inner">
+                <!-- Front -->
+                <div class="flip-card-front">
+                  <div class="flip-card-img-box">
+                    <img src="./assets/images/dish-gulab-jamun.svg" alt="Royal Gulab Jamun with Saffron" loading="lazy">
+                  </div>
+                  <div class="flip-card-body">
+                    <div>
+                      <div class="dish-header-row">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                          <span class="diet-indicator veg" title="Vegetarian"><span class="diet-dot"></span></span>
+                          <h3 class="dish-title">Gulab Jamun</h3>
+                        </div>
+                        <span class="dish-price">₹80</span>
+                      </div>
+                      <div class="dish-tags-row">
+                        <span class="menu-tag-pill bestseller">Sweet Note</span>
+                        <span class="menu-tag-pill">Pistachio Vark</span>
+                      </div>
+                      <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                        Warm, soft khoya dumplings bathed in saffron-cardamom sugar syrup.
+                      </p>
+                    </div>
+                    <div class="flip-card-hint">
+                      <span>↻</span> Flip to read the story
+                    </div>
+                  </div>
+                </div>
+                <!-- Back -->
+                <div class="flip-card-back">
+                  <div>
+                    <h4>Royal Gulab Jamun</h4>
+                    <p class="back-cultural-story">
+                      "Made with pure reduced mawa and a touch of paneer for melt-in-the-mouth delicacy. Bathed in warm chashni infused with organic rose water and crushed pistachios."
+                    </p>
+                    <div class="back-spice-notes">
+                      <strong>Infusion:</strong> Damask rose petals, green cardamom seeds, edible silver vark.
+                    </div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="color: var(--color-saffron); font-weight: 700; font-size: 1.2rem;">₹80</span>
+                    <a href="menu.html" class="btn btn-accent" style="padding: 6px 14px; font-size: 0.82rem; min-height: 32px;">Order on Menu</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="menu.html" class="btn btn-primary btn-chai-fill">
+            Explore All 50+ Regional Dishes &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Garland Divider -->
+    <div class="garland-divider" aria-hidden="true">
+      <div class="garland-flower-icon">
+        <img src="./assets/images/tea-leaf.svg" alt="" width="26" height="26">
+      </div>
+    </div>
+
+    <!-- 4. "WHY CHAI & CHRONICLES" FEATURE CARDS -->
+    <section class="why-section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-pretitle">
+            <span>🪔</span> Our Promise
+          </div>
+          <h2 id="why-heading" class="section-title">
+            Why Chai & Chronicles?
+          </h2>
+          <p class="section-subtitle">
+            More than just a beverage stop — a space curated for unhurried thought, craftsmanship, and soul.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <article class="feature-card reveal delay-100">
+            <div class="feature-icon-wrapper" aria-hidden="true">🍃</div>
+            <h3 class="feature-title">Single-Estate Teas</h3>
+            <p class="feature-desc">
+              Ethically sourced direct from high-elevation gardens in Upper Assam, Darjeeling, and Nilgiri. Handpicked whole leaves, never artificial flavors.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card reveal delay-200">
+            <div class="feature-icon-wrapper" aria-hidden="true">🏺</div>
+            <h3 class="feature-title">Terracotta Kulhads</h3>
+            <p class="feature-desc">
+              Hand-spun on traditional wheels by rural potters. Every porous cup imparts the ancient aroma of wet Indian earth (petrichor) to your tea.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card reveal delay-300">
+            <div class="feature-icon-wrapper" aria-hidden="true">🎙️</div>
+            <h3 class="feature-title">Storytelling Baithaks</h3>
+            <p class="feature-desc">
+              From open-mic poetry and Urdu nazms to weekend book exchanges and acoustic folk baithaks. A vibrant sanctuary for living literature.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card reveal delay-400">
+            <div class="feature-icon-wrapper" aria-hidden="true">🐾</div>
+            <h3 class="feature-title">Cozy, Pet-Friendly Nooks</h3>
+            <p class="feature-desc">
+              500+ curated classic books, high-speed free Wi-Fi, sunlit courtyard seating, and a warm welcome for your four-legged furry companions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Garland Divider -->
+    <div class="garland-divider" aria-hidden="true">
+      <div class="garland-flower-icon">
+        <img src="./assets/images/marigold-petal.svg" alt="" width="26" height="26">
+      </div>
+    </div>
+
+    <!-- 5. TESTIMONIALS SLIDER -->
+    <section class="testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-pretitle">
+            <span>💌</span> Postcards from Guests
+          </div>
+          <h2 id="testimonials-heading" class="section-title">
+            Words From Our Storytellers
+          </h2>
+        </div>
+
+        <div class="testimonial-postcard-stage reveal">
+          <div class="testimonial-card" id="testimonials-slider-content">
+            <!-- Dynamic Content Injected by main.js -->
+          </div>
+
+          <!-- Slider Controls -->
+          <div style="display: flex; justify-content: center; gap: 14px; margin-top: 24px;">
+            <button class="carousel-arrow-btn" id="testi-prev-btn" aria-label="Previous testimonial">&larr;</button>
+            <button class="carousel-arrow-btn" id="testi-next-btn" aria-label="Next testimonial">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marigold Garland Divider -->
+    <div class="garland-divider" aria-hidden="true">
+      <div class="garland-flower-icon">
+        <img src="./assets/images/rangoli-motif.svg" alt="" width="28" height="28">
+      </div>
+    </div>
+
+    <!-- 6. CULTURAL EVENTS STRIP -->
+    <section class="events-section" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-pretitle">
+            <span>🎭</span> Cultural Calendar
+          </div>
+          <h2 id="events-heading" class="section-title">
+            Evenings of Verse & Melody
+          </h2>
+          <p class="section-subtitle">
+            Pull up a brass stool, order cutting chai, and immerse yourself in living oral heritage.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Event 1 -->
+          <article class="event-card reveal delay-100">
+            <div>
+              <span class="event-date-pill">🗓️ Every Friday • 7:00 PM</span>
+              <h3 class="event-title">Shayari & Open Mic Baithak</h3>
+              <p class="event-desc">
+                An intimate acoustic gathering for poets, spoken word artists, and storytellers. Microphones are open, and ginger chai is hot.
+              </p>
+            </div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%; min-height: 38px; font-size: 0.86rem;">
+              Reserve a Seat
+            </a>
+          </article>
+
+          <!-- Event 2 -->
+          <article class="event-card reveal delay-200">
+            <div>
+              <span class="event-date-pill">🗓️ Saturday • 4:30 PM</span>
+              <h3 class="event-title">Chai Tasting & Terroir Workshop</h3>
+              <p class="event-desc">
+                Learn the nuanced art of identifying single-estate CTC vs Orthodox grades, spice blending ratios, and brewing in earthen pots.
+              </p>
+            </div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%; min-height: 38px; font-size: 0.86rem;">
+              Reserve a Seat
+            </a>
+          </article>
+
+          <!-- Event 3 -->
+          <article class="event-card reveal delay-300">
+            <div>
+              <span class="event-date-pill">🗓️ Sunday • 10:30 AM</span>
+              <h3 class="event-title">Old-World Book Exchange Club</h3>
+              <p class="event-desc">
+                Bring a beloved paperback, leave a handwritten note inside the cover, and swap it with fellow bibliophiles over maska bun and coffee.
+              </p>
+            </div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%; min-height: 38px; font-size: 0.86rem;">
+              Join Discussion
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CALL-TO-ACTION BANNER -->
+    <section class="cta-banner-section" aria-label="Table Reservation Call to Action">
+      <div class="container">
+        <div class="cta-banner-card reveal-scale">
+          <h2>Your Book Nook Awaits.</h2>
+          <p>
+            Whether you seek a quiet afternoon with a leatherbound classic, an anniversary feast under fairy lights, or a lively adda with friends — we have a warm kulhad waiting for you.
+          </p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn btn-accent">
+              Reserve Your Table
+            </a>
+            <a href="menu.html" class="btn btn-secondary" style="background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.4);">
+              Explore Menu Items
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. SHARED FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-col">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+            <img src="./assets/icons/favicon.svg" alt="" width="32" height="32">
+            <span style="font-family: var(--font-display); font-size: 1.4rem; color: var(--color-saffron);">Chai & Chronicles</span>
+          </div>
+          <p class="footer-brand-desc">
+            A celebration of unhurried Indian book-cafe culture. Single-estate teas, authentic terracotta kulhads, soulful regional feasts, and handwritten stories.
+          </p>
+          <div class="footer-social-row">
+            <a href="https://instagram.com/chaiandchronicles" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://facebook.com/chaiandchronicles" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://youtube.com/@chaiandchronicles" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="https://x.com/chai_chronicles" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16m0-16L4 20"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Timings & Address -->
+        <div class="footer-col">
+          <h4>Timings & Address</h4>
+          <div class="footer-contact-item">
+            <span>⏰</span>
+            <div>
+              <strong>Monday – Sunday</strong><br>
+              8:00 AM – 11:00 PM
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>📍</span>
+            <div>
+              Miami Town, Near Bully Center,<br>
+              Lunow
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 3: Direct Connect -->
+        <div class="footer-col">
+          <h4>Direct Connect</h4>
+          <div class="footer-contact-item">
+            <span>📞</span>
+            <div>
+              <a href="tel:+91999999999">+91 99999 9999</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>💬</span>
+            <div>
+              <a href="https://wa.me/91999999999?text=Hi%20Chai%20%26%20Chronicles" target="_blank" rel="noopener noreferrer">WhatsApp Table Booking</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>✉️</span>
+            <div>
+              <a href="mailto:hello@chaiandchronicles.com">hello@chaiandchronicles.com</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <span>⭐</span>
+            <div>
+              <a href="https://search.google.com/local/writereview?placeid=ChaiAndChronicles" target="_blank" rel="noopener noreferrer">Review Us on Google</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div class="footer-col">
+          <h4>Chronicle Dispatch</h4>
+          <p style="font-size: 0.88rem; color: #E2D3C4;">
+            Subscribe to our weekly letter for poems, upcoming open mic lineups, and seasonal chai recipes.
+          </p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Shukriya! You are now subscribed to the Chronicle Dispatch.');">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required aria-label="Email address for newsletter">
+            <button type="submit" class="newsletter-submit-btn">Join</button>
+          </form>
+          <div style="margin-top: 18px;">
+            <span style="font-size: 0.8rem; color: var(--color-saffron-light);">
+              Doorstep Delivery Available on <strong>Zomato</strong> & <strong>Swiggy</strong>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="footer-bottom-row">
+        <div>
+          &copy; 2026 Chai & Chronicles. All rights reserved. Handcrafted with reverence for Indian heritage.
+        </div>
+        <div style="display: flex; gap: 20px;">
+          <a href="menu.html" style="color: #B59E8D;">Menu</a>
+          <a href="about.html" style="color: #B59E8D;">Our Story</a>
+          <a href="gallery.html" style="color: #B59E8D;">Gallery</a>
+          <a href="contact.html" style="color: #B59E8D;">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile App Sticky Bottom Action Bar -->
+  <nav class="mobile-bottom-bar" role="navigation" aria-label="Mobile Bottom Bar">
+    <div class="mobile-bottom-bar-inner">
+      <a href="index.html" class="mobile-bottom-item active" aria-label="Home">
+        <span class="icon">☕</span>
+        <span>Home</span>
+      </a>
+      <a href="menu.html" class="mobile-bottom-item" aria-label="Menu">
+        <span class="icon">📜</span>
+        <span>Menu</span>
+      </a>
+      <a href="https://wa.me/91999999999?text=Hi%20Chai%20%26%20Chronicles" target="_blank" rel="noopener noreferrer" class="mobile-bottom-item" aria-label="WhatsApp">
+        <span class="icon">💬</span>
+        <span>WhatsApp</span>
+      </a>
+      <a href="tel:+91999999999" class="mobile-bottom-item" aria-label="Call Us">
+        <span class="icon">📞</span>
+        <span>Call</span>
+      </a>
+      <a href="contact.html" class="mobile-bottom-item highlight-order" aria-label="Book Table">
+        <span class="icon">🪑</span>
+        <span>Book</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top-btn" aria-label="Back to top of page">
+    &uarr;
+  </button>
+
+  <!-- Scripts -->
+  <script src="./js/main.js"></script>
+</body>
+</html>

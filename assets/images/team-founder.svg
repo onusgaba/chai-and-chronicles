@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="100%" height="100%">
+  <defs>
+    <radialGradient id="archBg1" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FBF3E4"/>
+      <stop offset="70%" stop-color="#EEDBC0"/>
+      <stop offset="100%" stop-color="#D7BE98"/>
+    </radialGradient>
+    <clipPath id="mughalArchClip">
+      <path d="M20 340 L20 120 C20 40, 150 15, 150 15 C150 15, 280 40, 280 120 L280 340 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ornate Frame Border -->
+  <path d="M16 344 L16 118 C16 36, 150 10, 150 10 C150 10, 284 36, 284 118 L284 344 Z" fill="none" stroke="#D4AF37" stroke-width="4"/>
+  <path d="M20 340 L20 120 C20 40, 150 15, 150 15 C150 15, 280 40, 280 120 L280 340 Z" fill="url(#archBg1)"/>
+
+  <!-- Content Clustered in Arch -->
+  <g clip-path="url(#mughalArchClip)">
+    <!-- Subtle Background Rangoli -->
+    <circle cx="150" cy="140" r="85" fill="none" stroke="#F4A300" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+    
+    <!-- Kabir (Founder) Illustration -->
+    <!-- Shoulders / Kurta -->
+    <path d="M70 340 C75 260, 120 230, 150 230 C180 230, 225 260, 230 340 Z" fill="#5A3A22"/>
+    <!-- Bandhgala / Nehru Jacket Collar with brass buttons -->
+    <path d="M135 230 L150 245 L165 230 L165 340 L135 340 Z" fill="#7A1F2B"/>
+    <circle cx="150" cy="260" r="3" fill="#D4AF37"/>
+    <circle cx="150" cy="285" r="3" fill="#D4AF37"/>
+    <circle cx="150" cy="310" r="3" fill="#D4AF37"/>
+
+    <!-- Neck -->
+    <rect x="138" y="195" width="24" height="40" fill="#E0A97E"/>
+
+    <!-- Head & Beard -->
+    <ellipse cx="150" cy="160" rx="36" ry="42" fill="#E0A97E"/>
+    <!-- Well-groomed Beard -->
+    <path d="M124 165 C124 210, 176 210, 176 165 C170 195, 130 195, 124 165 Z" fill="#2C1B12"/>
+    <!-- Hair -->
+    <path d="M114 150 C114 110, 186 110, 186 150 C186 120, 114 120, 114 150 Z" fill="#2C1B12"/>
+
+    <!-- Spectacles (Round Vintage Scholar Glasses) -->
+    <circle cx="138" cy="155" r="11" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <circle cx="162" cy="155" r="11" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <line x1="149" y1="155" x2="151" y2="155" stroke="#D4AF37" stroke-width="2"/>
+
+    <!-- Gentle Warm Smile -->
+    <path d="M142 180 Q150 186 158 180" stroke="#8D4C2B" stroke-width="2" fill="none"/>
+
+    <!-- Teacup in hand hint -->
+    <ellipse cx="150" cy="330" rx="20" ry="8" fill="#C85A32"/>
+  </g>
+</svg>

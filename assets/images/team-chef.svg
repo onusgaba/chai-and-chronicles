@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="100%" height="100%">
+  <defs>
+    <radialGradient id="archBg2" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FDF6EB"/>
+      <stop offset="70%" stop-color="#F2DEC6"/>
+      <stop offset="100%" stop-color="#DEBFA1"/>
+    </radialGradient>
+    <clipPath id="mughalArchClip2">
+      <path d="M20 340 L20 120 C20 40, 150 15, 150 15 C150 15, 280 40, 280 120 L280 340 Z"/>
+    </clipPath>
+  </defs>
+
+  <path d="M16 344 L16 118 C16 36, 150 10, 150 10 C150 10, 284 36, 284 118 L284 344 Z" fill="none" stroke="#D4AF37" stroke-width="4"/>
+  <path d="M20 340 L20 120 C20 40, 150 15, 150 15 C150 15, 280 40, 280 120 L280 340 Z" fill="url(#archBg2)"/>
+
+  <g clip-path="url(#mughalArchClip2)">
+    <circle cx="150" cy="140" r="85" fill="none" stroke="#FF8C1A" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+    
+    <!-- Ananya (Head Chef & Recipe Chronicler) -->
+    <!-- Saffron & Maroon Chef Apron / Kurti -->
+    <path d="M70 340 C75 260, 120 230, 150 230 C180 230, 225 260, 230 340 Z" fill="#F4A300"/>
+    <path d="M110 250 L190 250 L185 340 L115 340 Z" fill="#7A1F2B"/>
+
+    <!-- Neck -->
+    <rect x="140" y="195" width="20" height="40" fill="#E8B58D"/>
+
+    <!-- Head -->
+    <ellipse cx="150" cy="162" rx="32" ry="38" fill="#E8B58D"/>
+    <!-- Elegant Hair Bun (Juda) with Jasmine Gajra -->
+    <circle cx="150" cy="115" r="24" fill="#20140D"/>
+    <!-- Jasmine Flowers in Hair -->
+    <circle cx="138" cy="118" r="4" fill="#FFFFFF"/>
+    <circle cx="146" cy="114" r="4" fill="#FFFFFF"/>
+    <circle cx="154" cy="114" r="4" fill="#FFFFFF"/>
+    <circle cx="162" cy="118" r="4" fill="#FFFFFF"/>
+    <path d="M118 155 C118 120, 182 120, 182 155 C175 130, 125 130, 118 155 Z" fill="#20140D"/>
+
+    <!-- Traditional Small Maroon Bindi -->
+    <circle cx="150" cy="148" r="2.5" fill="#7A1F2B"/>
+
+    <!-- Eyes & Smile -->
+    <path d="M136 156 Q141 154 146 156" stroke="#20140D" stroke-width="2" fill="none"/>
+    <path d="M154 156 Q159 154 164 156" stroke="#20140D" stroke-width="2" fill="none"/>
+    <path d="M142 178 Q150 184 158 178" stroke="#8D4C2B" stroke-width="2" fill="none"/>
+
+    <!-- Jhumka Earrings -->
+    <polygon points="120,165 125,172 115,172" fill="#D4AF37"/>
+    <polygon points="180,165 185,172 175,172" fill="#D4AF37"/>
+  </g>
+</svg>

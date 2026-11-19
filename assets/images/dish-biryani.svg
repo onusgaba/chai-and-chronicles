@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="biryaniBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#382512"/>
+      <stop offset="100%" stop-color="#1B0F05"/>
+    </radialGradient>
+    <linearGradient id="brassHandi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="40%" stop-color="#D4AF37"/>
+      <stop offset="80%" stop-color="#8D6E18"/>
+      <stop offset="100%" stop-color="#4A380A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#biryaniBg)"/>
+
+  <!-- Royal Brass Thali / Degchi Base -->
+  <ellipse cx="200" cy="180" rx="160" ry="75" fill="#140602" opacity="0.4"/>
+  <ellipse cx="200" cy="175" rx="150" ry="68" fill="url(#brassHandi)"/>
+  <ellipse cx="200" cy="170" rx="140" ry="60" fill="#6B5211"/>
+
+  <!-- Basmati Rice Mound (Golden Saffron & Pearl White Grains) -->
+  <ellipse cx="200" cy="165" rx="132" ry="54" fill="#FFF8E7"/>
+  <ellipse cx="200" cy="160" rx="115" ry="45" fill="#FFE082"/>
+  <ellipse cx="200" cy="155" rx="95" ry="36" fill="#F4A300" opacity="0.85"/>
+
+  <!-- Gilded Rice Grains & Spices -->
+  <!-- Birista (Crisp Caramelized Fried Onions) -->
+  <path d="M150 145 Q165 140 175 148" stroke="#4E1F00" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M190 135 Q205 130 215 140" stroke="#4E1F00" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M225 145 Q240 142 250 150" stroke="#4E1F00" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M160 165 Q180 160 190 170" stroke="#4E1F00" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M210 162 Q230 168 245 160" stroke="#4E1F00" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Green Mint & Coriander Sprigs -->
+  <circle cx="180" cy="150" r="3" fill="#2E7D32"/>
+  <circle cx="215" cy="145" r="3.5" fill="#2E7D32"/>
+  <circle cx="198" cy="168" r="2.8" fill="#2E7D32"/>
+
+  <!-- Boiled Egg / Paneer Slice -->
+  <ellipse cx="195" cy="145" rx="16" ry="11" fill="#FFFFFF" transform="rotate(-15 195 145)"/>
+  <ellipse cx="193" cy="145" rx="9" ry="7" fill="#FFC107" transform="rotate(-15 193 145)"/>
+
+  <!-- Saffron Strands -->
+  <path d="M140 160 Q145 155 150 162" stroke="#D32F2F" stroke-width="1.2"/>
+  <path d="M235 150 Q240 145 246 153" stroke="#D32F2F" stroke-width="1.2"/>
+
+  <!-- Fragrant Steam Whiff -->
+  <path d="M180 120 Q165 90 185 65" fill="none" stroke="#FFE082" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M215 115 Q235 85 210 60" fill="none" stroke="#FFE082" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

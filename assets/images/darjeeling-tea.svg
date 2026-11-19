@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="darjSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#90CAF9"/>
+      <stop offset="60%" stop-color="#E1F5FE"/>
+      <stop offset="100%" stop-color="#FFF9C4"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="400" height="280" fill="url(#darjSky)"/>
+  
+  <!-- Snow Peaks of Kanchenjunga -->
+  <polygon points="120,130 180,45 230,130" fill="#ECEFF1"/>
+  <polygon points="180,45 195,75 180,90 165,70" fill="#CFD8DC"/>
+  <polygon points="210,140 270,30 330,140" fill="#FFFFFF"/>
+  <polygon points="270,30 290,65 270,85 250,60" fill="#B0BEC5"/>
+  <polygon points="300,130 350,65 400,130" fill="#ECEFF1"/>
+
+  <!-- Mountain Slopes & Tea Valleys -->
+  <path d="M0 150 Q140 120 280 150 T400 140 L400 280 L0 280 Z" fill="#2E7D32"/>
+  <path d="M0 190 Q120 160 250 185 T400 170 L400 280 L0 280 Z" fill="#1B5E20"/>
+  
+  <!-- Contour Rows of Tea Garden -->
+  <path d="M-10 230 Q120 195 240 220 T410 205" fill="none" stroke="#43A047" stroke-width="14" stroke-dasharray="16 10"/>
+  <path d="M-10 265 Q130 230 260 255 T410 240" fill="none" stroke="#2E7D32" stroke-width="16" stroke-dasharray="18 12"/>
+</svg>

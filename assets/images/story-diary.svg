@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="leatherCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4E2310"/>
+      <stop offset="50%" stop-color="#341508"/>
+      <stop offset="100%" stop-color="#200B03"/>
+    </linearGradient>
+    <linearGradient id="pageGradLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAD9BD"/>
+      <stop offset="20%" stop-color="#FBF3E4"/>
+      <stop offset="85%" stop-color="#F4E8D1"/>
+      <stop offset="100%" stop-color="#D7BE9B"/>
+    </linearGradient>
+    <linearGradient id="pageGradRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7BE9B"/>
+      <stop offset="15%" stop-color="#F4E8D1"/>
+      <stop offset="80%" stop-color="#FBF3E4"/>
+      <stop offset="100%" stop-color="#EAD9BD"/>
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4A300"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9E7818"/>
+    </linearGradient>
+    <radialGradient id="teaStain" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#7A3F18" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#7A3F18" stop-opacity="0.32"/>
+      <stop offset="96%" stop-color="#552709" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#552709" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Drop Shadow -->
+  <ellipse cx="250" cy="355" rx="220" ry="22" fill="#1A0A03" opacity="0.45"/>
+
+  <!-- Leather Bound Book Spine & Outer Wings -->
+  <path d="M35 50 Q250 35 465 50 L470 340 Q250 330 30 340 Z" fill="url(#leatherCover)" stroke="#D4AF37" stroke-width="1.5"/>
+
+  <!-- Gilded Book Corners -->
+  <polygon points="35,50 65,50 35,80" fill="#D4AF37" opacity="0.85"/>
+  <polygon points="465,50 435,50 465,80" fill="#D4AF37" opacity="0.85"/>
+  <polygon points="30,340 60,340 30,310" fill="#D4AF37" opacity="0.85"/>
+  <polygon points="470,340 440,340 470,310" fill="#D4AF37" opacity="0.85"/>
+
+  <!-- Left Page Stack -->
+  <path d="M48 60 Q245 48 248 58 L248 322 Q245 328 44 324 Z" fill="url(#pageGradLeft)"/>
+  <!-- Left Page Deckle Edge -->
+  <path d="M48 60 C46 120 44 190 46 250 C44 280 43 310 44 324" stroke="#D1B690" stroke-width="2" fill="none"/>
+
+  <!-- Right Page Stack -->
+  <path d="M252 58 Q255 48 452 60 L456 324 Q255 328 252 322 Z" fill="url(#pageGradRight)"/>
+  <path d="M452 60 C454 120 456 190 454 250 C456 280 457 310 456 324" stroke="#D1B690" stroke-width="2" fill="none"/>
+
+  <!-- Deep Spine Crease Shadow -->
+  <path d="M245 52 Q250 50 255 52 L255 328 Q250 330 245 328 Z" fill="#694627" opacity="0.55"/>
+
+  <!-- Left Page Handwritten Lines & Poetry -->
+  <g stroke="#614227" stroke-width="1.2" opacity="0.55" stroke-linecap="round">
+    <!-- Chapter Heading -->
+    <path d="M75 90 L160 90" stroke="#7A1F2B" stroke-width="2.5" opacity="0.85"/>
+    <path d="M75 105 L135 105" stroke="#F4A300" stroke-width="1.5" opacity="0.9"/>
+    
+    <!-- Evocative Diary Lines -->
+    <path d="M75 130 Q120 128 215 130"/>
+    <path d="M75 152 Q130 150 220 152"/>
+    <path d="M75 174 Q110 172 205 174"/>
+    <path d="M75 196 Q140 194 218 196"/>
+    <path d="M75 218 Q125 216 195 218"/>
+    <path d="M75 240 Q130 238 215 240"/>
+    <path d="M75 262 Q110 260 180 262"/>
+    <path d="M75 284 Q120 282 150 284"/>
+  </g>
+
+  <!-- Tea Ring Stain on Left Page (Old world authenticity) -->
+  <circle cx="180" cy="235" r="45" fill="url(#teaStain)"/>
+  <!-- Second faint ring -->
+  <circle cx="183" cy="233" r="43" fill="none" stroke="#7A3F18" stroke-width="1.2" stroke-dasharray="8 6" opacity="0.25"/>
+
+  <!-- Right Page Illustration: Hand-Drawn Kulhad & Story Note -->
+  <g stroke="#614227" stroke-width="1.2" opacity="0.6" stroke-linecap="round">
+    <path d="M285 90 L380 90" stroke="#7A1F2B" stroke-width="2.5" opacity="0.85"/>
+    <path d="M285 105 L350 105" stroke="#F4A300" stroke-width="1.5" opacity="0.9"/>
+
+    <path d="M285 130 Q340 128 425 130"/>
+    <path d="M285 152 Q350 150 415 152"/>
+    <path d="M285 174 Q360 172 430 174"/>
+    <path d="M285 196 Q330 194 400 196"/>
+  </g>
+
+  <!-- Small Sketch on Right Page -->
+  <g transform="translate(340, 240) scale(0.65)" stroke="#7A3018" fill="none" opacity="0.75">
+    <path d="M10 20 L16 55 Q20 62 40 62 Q60 62 64 55 L70 20 Z" stroke-width="2"/>
+    <ellipse cx="40" cy="20" rx="30" ry="7" stroke-width="2"/>
+    <path d="M30 12 Q24 0 35 -15" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <path d="M48 10 Q55 -2 44 -18" stroke-width="1.5" stroke-dasharray="3 2"/>
+  </g>
+  <text x="325" y="302" font-family="'Playfair Display', serif" font-style="italic" font-size="12" fill="#7A1F2B" opacity="0.8">
+    "Khaas Chai, Lambi Baatein"
+  </text>
+
+  <!-- Golden Silk Bookmark Ribbon dangling from spine -->
+  <path d="M250 50 Q248 180 258 350 L270 375 L280 345 Q262 180 254 50 Z" fill="url(#goldRibbon)"/>
+  <polygon points="258,350 270,375 280,345 270,355" fill="#B38600"/>
+</svg>

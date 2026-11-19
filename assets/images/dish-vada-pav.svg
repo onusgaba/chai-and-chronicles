@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="vpBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#362215"/>
+      <stop offset="100%" stop-color="#190F08"/>
+    </radialGradient>
+    <linearGradient id="bunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5D08C"/>
+      <stop offset="40%" stop-color="#D79E47"/>
+      <stop offset="100%" stop-color="#B27424"/>
+    </linearGradient>
+    <radialGradient id="vadaGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#FFB300"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#vpBg)"/>
+
+  <!-- Newspaper / Butterpaper Serving Sheet (Old Mumbai Street Nostalgia) -->
+  <polygon points="60,240 330,250 360,160 80,150" fill="#FBF3E4" stroke="#D7CCC8" stroke-width="1.5"/>
+  <!-- Newspaper Text Hint -->
+  <line x1="90" y1="165" x2="200" y2="165" stroke="#8D6E63" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <line x1="90" y1="175" x2="190" y2="175" stroke="#8D6E63" stroke-width="1.2" stroke-dasharray="6 3"/>
+
+  <!-- Vada Pav (Bottom Bun) -->
+  <path d="M120 195 Q200 230 280 195 L275 220 Q200 245 125 220 Z" fill="#E0A653"/>
+
+  <!-- Crispy Golden Batata Vada (Spiced Potato Ball) -->
+  <ellipse cx="200" cy="180" rx="60" ry="38" fill="url(#vadaGrad)" stroke="#C86A00" stroke-width="1.5"/>
+  <circle cx="180" cy="175" r="2" fill="#E65100"/>
+  <circle cx="220" cy="182" r="2.5" fill="#E65100"/>
+
+  <!-- Red Garlic & Peanut Chutney Powder (Lasun Chutney) -->
+  <ellipse cx="200" cy="170" rx="68" ry="12" fill="#C2185B" opacity="0.8"/>
+  <circle cx="170" cy="172" r="1.5" fill="#FFCDD2"/>
+  <circle cx="190" cy="168" r="1.8" fill="#FFCDD2"/>
+  <circle cx="215" cy="171" r="1.5" fill="#FFCDD2"/>
+  <circle cx="235" cy="173" r="1.2" fill="#FFCDD2"/>
+
+  <!-- Green Chutney Drizzle -->
+  <path d="M150 178 Q200 168 250 180" stroke="#388E3C" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Top Pav Bun (Golden, Butter-Glazed) -->
+  <path d="M115 170 C110 100, 290 100, 285 170 C240 182, 160 182, 115 170 Z" fill="url(#bunGrad)" stroke="#8D5514" stroke-width="1.5"/>
+  <ellipse cx="190" cy="125" rx="35" ry="12" fill="#FFF3E0" opacity="0.45" transform="rotate(-10 190 125)"/>
+
+  <!-- Fried Salted Green Chili on Side -->
+  <path d="M260 215 Q310 220 330 200" fill="none" stroke="#2E7D32" stroke-width="6" stroke-linecap="round"/>
+  <path d="M330 200 L340 195" stroke="#1B5E20" stroke-width="2"/>
+</svg>

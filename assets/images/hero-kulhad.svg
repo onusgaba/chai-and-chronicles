@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Terracotta Outer Texture Gradient -->
+    <linearGradient id="kulhadBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#803517"/>
+      <stop offset="25%" stop-color="#C25A30"/>
+      <stop offset="55%" stop-color="#E2784B"/>
+      <stop offset="85%" stop-color="#A54320"/>
+      <stop offset="100%" stop-color="#67250E"/>
+    </linearGradient>
+
+    <!-- Hot Chai Surface Gradient -->
+    <radialGradient id="chaiSurface" cx="48%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#FFE8C2"/>
+      <stop offset="25%" stop-color="#E29542"/>
+      <stop offset="65%" stop-color="#9A501F"/>
+      <stop offset="100%" stop-color="#55240B"/>
+    </radialGradient>
+
+    <!-- Brass Saucer Gradient -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDF73"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#9E7818"/>
+      <stop offset="100%" stop-color="#594208"/>
+    </linearGradient>
+
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#210F06" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#210F06" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#210F06" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm Golden Ambient Glow -->
+    <radialGradient id="ambientAura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#F4A300" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FF8C1A" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#5A3A22" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Light Halo -->
+  <circle cx="250" cy="240" r="210" fill="url(#ambientAura)"/>
+
+  <!-- Cast Shadow Under Brass Coaster -->
+  <ellipse cx="250" cy="425" rx="190" ry="32" fill="url(#shadowGrad)"/>
+
+  <!-- Brass Thali / Coaster -->
+  <ellipse cx="250" cy="410" rx="175" ry="34" fill="url(#brassGrad)"/>
+  <ellipse cx="250" cy="408" rx="160" ry="29" fill="#9E7818"/>
+  <ellipse cx="250" cy="406" rx="155" ry="27" fill="url(#brassGrad)"/>
+  <!-- Engraved Ring Motifs on Brass -->
+  <ellipse cx="250" cy="406" rx="140" ry="24" fill="none" stroke="#6C4F07" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- Kulhad Cast Shadow on Coaster -->
+  <ellipse cx="250" cy="385" rx="72" ry="16" fill="#4A2608" opacity="0.7"/>
+
+  <!-- Kulhad Terracotta Cup -->
+  <!-- Cup Base -->
+  <path d="M182 220 
+           C188 300, 198 370, 206 384 
+           C218 392, 282 392, 294 384 
+           C302 370, 312 300, 318 220 
+           Z" 
+        fill="url(#kulhadBody)"/>
+
+  <!-- Terracotta Handcrafted Rings & Ridges -->
+  <path d="M187 265 Q250 285 313 265" fill="none" stroke="#7A2D10" stroke-width="3" opacity="0.7"/>
+  <path d="M192 305 Q250 322 308 305" fill="none" stroke="#7A2D10" stroke-width="3" opacity="0.6"/>
+  <path d="M197 345 Q250 360 303 345" fill="none" stroke="#7A2D10" stroke-width="2.5" opacity="0.6"/>
+
+  <!-- Earth Texture Highlights (Clay flecks) -->
+  <circle cx="220" cy="275" r="1.5" fill="#FCEBD6" opacity="0.6"/>
+  <circle cx="270" cy="290" r="1.8" fill="#FCEBD6" opacity="0.5"/>
+  <circle cx="240" cy="330" r="1.2" fill="#FCEBD6" opacity="0.4"/>
+  <circle cx="285" cy="340" r="1.5" fill="#3D1405" opacity="0.6"/>
+
+  <!-- Kulhad Rim Outer Lip -->
+  <ellipse cx="250" cy="220" rx="68" ry="20" fill="#752B10"/>
+  <ellipse cx="250" cy="219" rx="65" ry="18" fill="url(#kulhadBody)"/>
+
+  <!-- Hot Cutting Masala Chai Surface -->
+  <ellipse cx="250" cy="217" rx="58" ry="15" fill="url(#chaiSurface)"/>
+
+  <!-- Chai Cream / Malai Swirls & Foam Bubbles -->
+  <ellipse cx="242" cy="216" rx="34" ry="8" fill="#FFF4DE" opacity="0.35"/>
+  <ellipse cx="248" cy="218" rx="22" ry="5" fill="#FFE5BA" opacity="0.5"/>
+  <circle cx="230" cy="215" r="2.8" fill="#FFF9ED" opacity="0.85"/>
+  <circle cx="235" cy="217" r="1.8" fill="#FFF9ED" opacity="0.9"/>
+  <circle cx="260" cy="218" r="2.2" fill="#FFF9ED" opacity="0.8"/>
+  <circle cx="268" cy="216" r="1.5" fill="#FFF9ED" opacity="0.75"/>
+  <circle cx="246" cy="214" r="3" fill="#FFFBF5" opacity="0.9"/>
+
+  <!-- Saffron Strands Floating -->
+  <path d="M242 214 Q247 212 250 216" fill="none" stroke="#D32F2F" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M255 215 Q258 217 263 214" fill="none" stroke="#E65100" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Cardamom Pod Floating Beside Rim -->
+  <ellipse cx="222" cy="217" rx="5" ry="3" fill="#6B8E23" transform="rotate(-15 222 217)"/>
+  <path d="M219 217 L225 217" stroke="#485E15" stroke-width="0.8"/>
+
+  <!-- Star Anise Garnish on Saucer -->
+  <g transform="translate(145, 385) scale(0.65)">
+    <circle cx="30" cy="30" r="5" fill="#4A2610"/>
+    <path d="M30 30 L30 10 L35 22 Z" fill="#67381B"/>
+    <path d="M30 30 L48 18 L38 28 Z" fill="#7A4220"/>
+    <path d="M30 30 L50 35 L38 34 Z" fill="#5E3116"/>
+    <path d="M30 30 L38 48 L32 38 Z" fill="#67381B"/>
+    <path d="M30 30 L18 46 L24 36 Z" fill="#7A4220"/>
+    <path d="M30 30 L10 30 L22 26 Z" fill="#5E3116"/>
+    <path d="M30 30 L16 16 L25 24 Z" fill="#67381B"/>
+    <circle cx="30" cy="30" r="4" fill="#381B0A"/>
+  </g>
+
+  <!-- Cinnamon Stick Beside Kulhad -->
+  <g transform="translate(325, 380) rotate(-22)">
+    <rect x="0" y="0" width="48" height="11" rx="5" fill="#7B3F11"/>
+    <line x1="4" y1="3" x2="44" y2="3" stroke="#9A531C" stroke-width="1"/>
+    <line x1="4" y1="7" x2="44" y2="7" stroke="#5C2C07" stroke-width="1.2"/>
+    <ellipse cx="44" cy="5.5" rx="3" ry="5.5" fill="#462004"/>
+  </g>
+
+  <!-- Marigold Petals on Brass Plate -->
+  <path d="M185 395 C180 390 190 382 196 388 C200 392 195 400 185 395 Z" fill="#FF8C1A"/>
+  <path d="M192 390 C188 387 194 382 198 385 C201 388 198 393 192 390 Z" fill="#F4A300"/>
+  <path d="M312 405 C310 398 320 395 325 400 C328 404 322 410 312 405 Z" fill="#FF8C1A"/>
+  <path d="M317 402 C315 398 322 396 325 399 C327 402 323 406 317 402 Z" fill="#F4A300"/>
+
+  <!-- Rising Steam Swirls (Stylized & Hand-drawn) -->
+  <g filter="url(#softGlow)" opacity="0.85">
+    <path d="M232 190 Q218 140 236 100 T220 40" fill="none" stroke="#FFE6A7" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M250 185 Q268 135 248 85 T262 30" fill="none" stroke="#FFF5DC" stroke-width="5" stroke-linecap="round"/>
+    <path d="M266 195 Q282 145 264 105 T278 45" fill="none" stroke="#F4A300" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

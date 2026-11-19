@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 100" width="60" height="100">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4E7C33"/>
+      <stop offset="50%" stop-color="#315E1D"/>
+      <stop offset="100%" stop-color="#1B3810"/>
+    </linearGradient>
+  </defs>
+  <!-- Curving Tea Leaf -->
+  <path d="M30 5 C50 30, 58 65, 30 95 C2 65, 10 30, 30 5 Z" fill="url(#leafGrad)"/>
+  <!-- Central Vein -->
+  <path d="M30 10 Q31 50 30 90" fill="none" stroke="#7CB342" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Lateral Veins -->
+  <path d="M30 30 Q42 22 46 25" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+  <path d="M30 45 Q44 38 48 42" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+  <path d="M30 60 Q42 54 45 58" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+  <path d="M30 30 Q18 22 14 25" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+  <path d="M30 45 Q16 38 12 42" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+  <path d="M30 60 Q18 54 15 58" fill="none" stroke="#7CB342" stroke-width="1" opacity="0.7"/>
+</svg>

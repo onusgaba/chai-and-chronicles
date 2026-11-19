@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 70" width="60" height="70">
+  <defs>
+    <linearGradient id="marigoldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF5722"/>
+      <stop offset="40%" stop-color="#FF8C1A"/>
+      <stop offset="85%" stop-color="#F4A300"/>
+      <stop offset="100%" stop-color="#FFE082"/>
+    </linearGradient>
+  </defs>
+  <path d="M30 65 C15 50, 5 35, 12 18 C17 6, 43 6, 48 18 C55 35, 45 50, 30 65 Z" fill="url(#marigoldGrad)"/>
+  <path d="M30 60 Q30 30 30 14" stroke="#E65100" stroke-width="1.2" opacity="0.6"/>
+</svg>
