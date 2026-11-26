@@ -216,63 +216,92 @@ function initCustomCursor() {
 }
 
 /* ----------------------------------------------------------------------------
-   5. AMBIENT SITAR / LO-FI SYNTHESIZER AUDIO
+   5. AMBIENT SITAR / LO-FI YOUTUBE AUDIO
+   ----------------------------------------------------------------------------
+   CAFE OWNER: To change the ambient track, replace the VIDEO_ID below
+   with any YouTube video ID. The video ID is the part after "v=" or
+   after "youtu.be/" in a YouTube URL.
    ---------------------------------------------------------------------------- */
 function initAmbientAudio() {
   const audioBtn = document.getElementById('ambient-audio-toggle');
   if (!audioBtn) return;
 
-  let audioCtx = null;
+  /* ---- CHANGE THIS to swap the ambient track ---- */
+  const YOUTUBE_VIDEO_ID = 'HLpJDxtGuhE';
+  /* ------------------------------------------------ */
+
+  let player = null;
   let isPlaying = false;
-  let droneGain = null;
-  let oscillators = [];
+  let ytReady = false;
 
-  const startDrone = () => {
-    if (!audioCtx) {
-      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    }
-    if (audioCtx.state === 'suspended') {
-      audioCtx.resume();
-    }
+  // Load YouTube IFrame API once
+  if (!window.YT) {
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(tag);
+  }
 
-    droneGain = audioCtx.createGain();
-    droneGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-    droneGain.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + 1.5);
-    droneGain.connect(audioCtx.destination);
+  // Hidden container for the YT player
+  let playerDiv = document.getElementById('yt-ambient-player');
+  if (!playerDiv) {
+    playerDiv = document.createElement('div');
+    playerDiv.id = 'yt-ambient-player';
+    playerDiv.style.cssText = 'position:fixed;top:-9999px;left:-9999px;width:1px;height:1px;pointer-events:none;opacity:0;';
+    document.body.appendChild(playerDiv);
+  }
 
-    // Warm Indian Sitar/Tanpura harmonics:
-    // Root tone Sa (C#3 / ~136.1 Hz - traditional meditation frequency), Pa fifth (204.15 Hz), octave Sa (272.2 Hz)
-    const frequencies = [136.1, 204.15, 272.2, 408.3];
-    oscillators = frequencies.map((freq, index) => {
-      const osc = audioCtx.createOscillator();
-      const filter = audioCtx.createBiquadFilter();
-      
-      osc.type = index % 2 === 0 ? 'sine' : 'triangle';
-      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-
-      filter.type = 'lowpass';
-      filter.frequency.setValueAtTime(650, audioCtx.currentTime);
-
-      osc.connect(filter);
-      filter.connect(droneGain);
-      osc.start();
-      return osc;
+  function createPlayer() {
+    player = new YT.Player('yt-ambient-player', {
+      videoId: YOUTUBE_VIDEO_ID,
+      playerVars: {
+        autoplay: 0,
+        loop: 1,
+        playlist: YOUTUBE_VIDEO_ID,  // Required for loop to work
+        controls: 0,
+        disablekb: 1,
+        modestbranding: 1,
+        rel: 0,
+        fs: 0,
+        origin: window.location.origin
+      },
+      events: {
+        onReady: () => {
+          ytReady = true;
+          player.setVolume(35);  // Ambient-level volume (0-100)
+        },
+        onStateChange: (e) => {
+          // If video ends and loop didn't trigger, restart
+          if (e.data === YT.PlayerState.ENDED) {
+            player.seekTo(0);
+            player.playVideo();
+          }
+        }
+      }
     });
+  }
 
-    isPlaying = true;
-    audioBtn.classList.add('playing');
-    audioBtn.setAttribute('aria-pressed', 'true');
-    const label = audioBtn.querySelector('.audio-label');
-    if (label) label.textContent = 'Ambient: On';
+  // Wait for YT API to load, then create player
+  if (window.YT && window.YT.Player) {
+    createPlayer();
+  } else {
+    window.onYouTubeIframeAPIReady = createPlayer;
+  }
+
+  const startMusic = () => {
+    if (ytReady && player) {
+      player.setVolume(35);
+      player.playVideo();
+      isPlaying = true;
+      audioBtn.classList.add('playing');
+      audioBtn.setAttribute('aria-pressed', 'true');
+      const label = audioBtn.querySelector('.audio-label');
+      if (label) label.textContent = 'Ambient: On';
+    }
   };
 
-  const stopDrone = () => {
-    if (droneGain && audioCtx) {
-      droneGain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.8);
-      setTimeout(() => {
-        oscillators.forEach(osc => osc.stop());
-        oscillators = [];
-      }, 900);
+  const stopMusic = () => {
+    if (player) {
+      player.pauseVideo();
     }
     isPlaying = false;
     audioBtn.classList.remove('playing');
@@ -283,9 +312,9 @@ function initAmbientAudio() {
 
   audioBtn.addEventListener('click', () => {
     if (!isPlaying) {
-      startDrone();
+      startMusic();
     } else {
-      stopDrone();
+      stopMusic();
     }
   });
 }
